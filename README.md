@@ -89,7 +89,11 @@ The notebook ends with two Gradio dashboards that run inside Colab:
 - Feed the user level into the predictions.
 - Re-run on 5,000,000 reviews with the corrected hotel extraction and refresh the model results.
 
-## 7. Repository contents
+## 7. How this project was built
+
+The idea, the objectives and the analytical choices are mine: what to measure, how to score a reviewer's reputation, which models to compare and how to read the results. The code was written with the help of an AI assistant, under my supervision: I defined each step, reviewed and ran the code, and checked that every result answered the project's objectives.
+
+## 8. Repository contents
 
 ```
 hotel_review_rating_prediction.ipynb   the full notebook: loading, cleaning, level, models, charts, dashboards
@@ -97,7 +101,7 @@ requirements.txt                       Python libraries used
 images/                                chart used in this README
 ```
 
-## 8. How to run it
+## 9. How to run it
 
 The easiest way is the **Open in Colab** button above: run the cells from top to bottom. The first cell downloads the data; choose the number of reviews in its form field (50,000 runs in seconds, 5,000,000 takes several minutes).
 
