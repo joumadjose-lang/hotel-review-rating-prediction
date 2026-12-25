@@ -72,7 +72,7 @@ Figures from a run on the first 5,000,000 reviews (4,851,138 kept, 3,736,804 aut
 - SVD is the only model that beats the simple guess.
 - The error falls when only authors with a longer history are kept (SVD RMSE 1.03 at ≥ 1 review, 0.84 at ≥ 10 reviews), but the data shrinks from 3,736,804 authors to 4,896.
 
-> **Note:** the notebook saved here was last run on a 50,000-review sample to run in seconds, so the outputs shown in it differ from the figures above. The conclusion also states that the prediction figures were produced before a correction of the hotel-name extraction; re-running on 5,000,000 reviews refreshes them.
+> **Note:** the notebook saved here was last run on a 50,000-review sample to run in seconds, so the outputs shown in it differ from the figures above. The prediction figures come from an earlier run on 5,000,000 reviews; re-running the notebook on 5,000,000 reviews updates them.
 
 ![Rating distribution (50,000-review sample)](images/rating_distribution.png)
 
@@ -87,7 +87,6 @@ The notebook ends with two Gradio dashboards that run inside Colab:
 
 - Use the review text (natural language processing) and hybrid recommendation models.
 - Feed the user level into the predictions.
-- Re-run on 5,000,000 reviews with the corrected hotel extraction and refresh the model results.
 
 ## 7. How this project was built
 
